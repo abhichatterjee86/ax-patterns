@@ -1,6 +1,6 @@
 # AX Patterns
 
-**50 AI interaction patterns, as Markdown, agent skills and prompts.**
+**50 AI interaction patterns, as Markdown, agent skills, prompts and React components.**
 From [axpatterns.design](https://axpatterns.design) - a free library of AI interaction patterns (AI UX patterns) organised by the 7 moments of a conversation: Discover, Ask, Wait, Read, Refine, Trust, Delegate.
 
 Every pattern has the story, every state over time, every device, when to use it and when not to, anatomy, do and avoid, writing and accessibility rules, the products it was seen in, related patterns and sources. The site has the same pages with live demos.
@@ -129,21 +129,37 @@ How people hand work to an agent, watch it, approve it and take it back.
 
 [prompts/](prompts/README.md) - ready-to-paste prompts for ChatGPT, Claude, Gemini or Copilot, no install needed: critique my AI flow, pick the patterns for my product, write the waiting states, design an approval gate, write the AI UX copy, accessibility check.
 
+And 1 build prompt and 1 review checklist for every pattern:
+
+- [prompts/build/](prompts/build/README.md) - paste into Claude Code, Cursor, v0, Lovable or Figma Make to build the pattern: every state in order, the parts, the rules, the wording and the accessibility requirements.
+- [prompts/checklists/](prompts/checklists/README.md) - a Markdown task list for a design review, a ticket or a pull request.
+
+## React components (shadcn/ui)
+
+6 patterns are React components in the [shadcn/ui registry](https://ui.shadcn.com/docs/registry) format, with every state, the wording and the accessibility rules built in. 1 command puts the file in your project - it is your code after that:
+
+```bash
+npx shadcn@latest add https://axpatterns.design/r/approval-gate.json
+```
+
+Approval gate, citations, thinking steps, streaming response, suggested prompts and AI errors. The source is in [registry/ax/](registry/ax), the catalogue in [registry.json](registry.json). Every pattern is also in the registry as a build spec (`<slug>-spec`) that saves its build prompt to `docs/ax-patterns/`. Pictures, usage and code: https://axpatterns.design/components
+
 ## For AI tools and agents
 
 - Every pattern as Markdown: `https://axpatterns.design/patterns/<slug>/markdown`; as JSON: `https://axpatterns.design/patterns/<slug>/json`
 - The whole library in 1 file: `https://axpatterns.design/llms-full.txt`; the index: `https://axpatterns.design/llms.txt`
-- A free, read-only MCP server: `https://axpatterns.design/mcp` (tools: `search_patterns`, `get_pattern`, `list_patterns`)
+- A free, read-only MCP server: `https://axpatterns.design/mcp` (tools: `search_patterns`, `get_pattern`, `get_build_prompt`, `list_patterns`)
+- Every pattern's build prompt: `https://axpatterns.design/patterns/<slug>/prompt`; review checklist: `https://axpatterns.design/patterns/<slug>/checklist`
 
 ## How this repo is made
 
-The content is generated from the site's own source, so it never drifts from [axpatterns.design](https://axpatterns.design). Fixes to a pattern's text go through the site: press **Suggest** on any pattern page, or open an issue here. Pull requests that change `patterns/` or `references/` directly will be overwritten by the next sync; pull requests for the skills and prompts are welcome.
+The content is generated from the site's own source, so it never drifts from [axpatterns.design](https://axpatterns.design). Fixes to a pattern's text go through the site: press **Suggest** on any pattern page, or open an issue here. Pull requests that change `patterns/` or `references/` directly will be overwritten by the next sync; pull requests for the skills, the prompts and the components are welcome.
 
-Last synced: 2026-12-09.
+Last synced: 2026-12-10.
 
 ## Licence
 
 - Pattern text and figures (`patterns/`, `references/`): [CC BY 4.0](LICENSE-CONTENT.md) - quote, teach, build on them, with credit and a link.
-- Skills, prompts and scripts: [MIT](LICENSE).
+- Skills, prompts, components and scripts: [MIT](LICENSE).
 
 Written by [Abhi Chatterjee](https://axpatterns.design/about), Senior AI Interaction Designer. Cite as: "AX Patterns by Abhi Chatterjee, https://axpatterns.design, CC BY 4.0".
