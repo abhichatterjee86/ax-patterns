@@ -136,6 +136,72 @@
       ]
     },
     {
+      "name": "autonomy-dial",
+      "type": "registry:component",
+      "title": "Autonomy dial",
+      "description": "A setting for how much the agent may do alone, named by what happens, with the real line in words - and a tag on each job: done alone, approved by you, or waiting for you.",
+      "author": "Abhi Chatterjee <https://axpatterns.design>",
+      "categories": [
+        "ai",
+        "ax-patterns"
+      ],
+      "docs": "Autonomy dial - read the pattern before you ship it: https://axpatterns.design/patterns/autonomy-dial",
+      "meta": {
+        "pattern": "https://axpatterns.design/patterns/autonomy-dial",
+        "usage": "<AutonomyDial\n  value={level}\n  onChange={setLevel}\n  levels={[\n    { value: \"ask\", label: \"Ask every time\", rule: \"Every refund waits for you.\" },\n    { value: \"big\", label: \"Ask for big ones\", rule: \"Refunds over £200 wait for you.\" },\n    { value: \"go\", label: \"Just do it\", rule: \"Every refund goes out alone.\" },\n  ]}\n/>\n\n<JobStatus status=\"alone\" /> // \"Done alone\" | \"approved\" | \"waiting\""
+      },
+      "files": [
+        {
+          "path": "registry/ax/autonomy-dial.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "plan-preview",
+      "type": "registry:component",
+      "title": "Plan preview",
+      "description": "The agent's plan before it starts: the goal said back, numbered steps people can fix in place, what it will use, and a Start button that names the size of the job. Then the same list shows progress.",
+      "author": "Abhi Chatterjee <https://axpatterns.design>",
+      "categories": [
+        "ai",
+        "ax-patterns"
+      ],
+      "docs": "Plan preview - read the pattern before you ship it: https://axpatterns.design/patterns/intent-preview",
+      "meta": {
+        "pattern": "https://axpatterns.design/patterns/intent-preview",
+        "usage": "<PlanPreview\n  goal=\"Plan the Year 5 trip to the Science Museum on 14 March for 32 pupils\"\n  steps={[\n    { id: \"1\", text: \"Book a coach for 36 people\" },\n    { id: \"2\", text: \"Book 32 pupil tickets and 4 adult tickets\" },\n    { id: \"3\", text: \"Email the 32 parents the consent form\" },\n  ]}\n  uses={[\"School card\", \"Parent emails\"]}\n  status={status} // \"review\" | \"running\" | \"done\"\n  current={stepIndex}\n  onStart={(steps) => run(steps)}\n  onDoItMyself={() => {}}\n  doneSummary=\"Booked the coach and 36 tickets, and emailed 32 parents.\"\n/>"
+      },
+      "files": [
+        {
+          "path": "registry/ax/plan-preview.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "feedback-buttons",
+      "type": "registry:component",
+      "title": "Feedback buttons",
+      "description": "Thumbs up and down that open a small form below the answer: reasons as 1-tap chips, an optional note, and sharing the chat off until ticked.",
+      "author": "Abhi Chatterjee <https://axpatterns.design>",
+      "categories": [
+        "ai",
+        "ax-patterns"
+      ],
+      "docs": "Feedback buttons - read the pattern before you ship it: https://axpatterns.design/patterns/granular-feedback",
+      "meta": {
+        "pattern": "https://axpatterns.design/patterns/granular-feedback",
+        "usage": "<FeedbackButtons\n  onSubmit={({ rating, reasons, note, shareChat }) => sendFeedback(...)}\n  badReasons={[\"Not what I asked\", \"Wrong or made up\", \"Out of date\", \"Too long\"]}\n/>"
+      },
+      "files": [
+        {
+          "path": "registry/ax/feedback-buttons.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
       "name": "entry-point-spec",
       "type": "registry:file",
       "title": "Entry point and AI button - build spec",

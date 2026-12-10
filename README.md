@@ -136,13 +136,13 @@ And 1 build prompt and 1 review checklist for every pattern:
 
 ## React components (shadcn/ui)
 
-6 patterns are React components in the [shadcn/ui registry](https://ui.shadcn.com/docs/registry) format, with every state, the wording and the accessibility rules built in. 1 command puts the file in your project - it is your code after that:
+9 patterns are React components in the [shadcn/ui registry](https://ui.shadcn.com/docs/registry) format, with every state, the wording and the accessibility rules built in. 1 command puts the file in your project - it is your code after that:
 
 ```bash
 npx shadcn@latest add https://axpatterns.design/r/approval-gate.json
 ```
 
-Approval gate, citations, thinking steps, streaming response, suggested prompts and AI errors. The source is in [registry/ax/](registry/ax), the catalogue in [registry.json](registry.json). Every pattern is also in the registry as a build spec (`<slug>-spec`) that saves its build prompt to `docs/ax-patterns/`. Pictures, usage and code: https://axpatterns.design/components
+Approval gate, citations, thinking steps, streaming response, suggested prompts, AI errors, autonomy dial, plan preview and feedback buttons. The source is in [registry/ax/](registry/ax), the catalogue in [registry.json](registry.json). Every pattern is also in the registry as a build spec (`<slug>-spec`) that saves its build prompt to `docs/ax-patterns/`. Pictures, usage and code: https://axpatterns.design/components
 
 ## For AI tools and agents
 
