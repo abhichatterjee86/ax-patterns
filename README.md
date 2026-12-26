@@ -155,7 +155,7 @@ Approval gate, citations, thinking steps, streaming response, suggested prompts,
 
 The content is generated from the site's own source, so it never drifts from [axpatterns.design](https://axpatterns.design). Fixes to a pattern's text go through the site: press **Suggest** on any pattern page, or open an issue here. Pull requests that change `patterns/` or `references/` directly will be overwritten by the next sync; pull requests for the skills, the prompts and the components are welcome.
 
-Last synced: 2026-12-10.
+Last synced: 2026-12-26.
 
 ## Licence
 
